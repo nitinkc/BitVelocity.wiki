@@ -126,5 +126,3 @@ infra/security/
 3. Switch provider and re-provision to another cloud.
 4. Document and automate secrets injection to microservices.
 5. Add OPA policies and mTLS as extension stories.
-
----

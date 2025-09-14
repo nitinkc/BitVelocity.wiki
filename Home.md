@@ -1,1 +1,1 @@
-Welcome to the BitVelocity Project
+Check the docs for more information.
